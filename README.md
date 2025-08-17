@@ -1,4 +1,4 @@
-# deepseek-r1-on-Inter-NPU
+# deepseek-r1-on-Intel-NPU
 deepseek-ai/DeepSeek-R1-Distill-Qwen的本地部署，NPU终于有用了
 
 ## 环境配置
